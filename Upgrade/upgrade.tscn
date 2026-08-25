@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bv4v7bkbn8nlb"]
+
+[ext_resource type="Script" uid="uid://4s7mh1vmocii" path="res://Upgrade/Upgrade.gd" id="1_xvv55"]
+[ext_resource type="Texture2D" uid="uid://d1i1y1ly5qy8t" path="res://Assets/icon.svg" id="2_ru674"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxr8f"]
+size = Vector2(128, 128)
+
+[node name="Upgrade Root" type="Node2D" unique_id=1274691661]
+
+[node name="Area" type="Area2D" parent="." unique_id=915760808]
+script = ExtResource("1_xvv55")
+
+[node name="Sprite" type="Sprite2D" parent="Area" unique_id=1342106283]
+texture = ExtResource("2_ru674")
+
+[node name="Collision Shape" type="CollisionShape2D" parent="Area" unique_id=1775331288]
+shape = SubResource("RectangleShape2D_oxr8f")
+
+[connection signal="mouse_entered" from="Area" to="Area" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Area" to="Area" method="_on_mouse_exited"]

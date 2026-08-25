@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dxrhvgcu0wev6"]
+
+[ext_resource type="Script" uid="uid://1qnc4ely5b5u" path="res://Clicker/Clicker.gd" id="1_nd7qw"]
+[ext_resource type="Texture2D" uid="uid://d1i1y1ly5qy8t" path="res://Assets/icon.svg" id="2_224h8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxr8f"]
+size = Vector2(128, 128)
+
+[node name="Root Clicker" type="Node2D" unique_id=1519710143]
+
+[node name="Area" type="Area2D" parent="." unique_id=326917744]
+script = ExtResource("1_nd7qw")
+
+[node name="Sprite" type="Sprite2D" parent="Area" unique_id=306941072]
+texture = ExtResource("2_224h8")
+
+[node name="Collision Shape" type="CollisionShape2D" parent="Area" unique_id=351786696]
+shape = SubResource("RectangleShape2D_oxr8f")
+
+[connection signal="mouse_entered" from="Area" to="Area" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Area" to="Area" method="_on_mouse_exited"]

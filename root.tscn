@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c23acplq3dxkm"]
+
+[ext_resource type="PackedScene" uid="uid://dxrhvgcu0wev6" path="res://Clicker/Clicker.tscn" id="1_pyidc"]
+[ext_resource type="Script" uid="uid://bcpygkkr8fdto" path="res://Amount.gd" id="1_vvh5c"]
+[ext_resource type="PackedScene" uid="uid://bv4v7bkbn8nlb" path="res://Upgrade/upgrade.tscn" id="2_vvh5c"]
+
+[node name="Root" type="Node2D" unique_id=2048499627]
+
+[node name="Label" type="Label" parent="." unique_id=1394198647]
+offset_left = -5.0
+offset_top = -252.0
+offset_right = 358.0
+offset_bottom = -206.0
+text = "0"
+script = ExtResource("1_vvh5c")
+metadata/_edit_use_anchors_ = true
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1393899602]
+
+[node name="Root Clicker" parent="." unique_id=1519710143 instance=ExtResource("1_pyidc")]
+position = Vector2(-222, 3)
+
+[node name="Upgrade Root" parent="." unique_id=1274691661 instance=ExtResource("2_vvh5c")]
+position = Vector2(278, 0)
